@@ -9,7 +9,7 @@
 [(주)구름](https://www.goorm.io/) | Backend Developer | [9oormthon-univ](https://9oormthon.university/) 웹 애플리케이션 서버 개발 및 인프라 관리/유지보수 | 2025.02.03 ~ 2025.03<br>
 [INGLO](https://teaminglo.framer.website/) | Backend Developer | [Giggle(andriod)](https://play.google.com/store/apps/details?id=com.teaminglo236.Giggle&hl=ko) / [Giggle(ios)](https://apps.apple.com/kr/app/giggle/id6738636373) 웹 애플리케이션 서버 개발 및 인프라 관리 | 2024.06 ~ 2025.07<br>
 [툭스캔](https://www.tookscan.com/) | Backend Developer | [툭스캔](https://www.tookscan.com) 웹 애플리케이션 서버 개발 및 인프라 관리 | 2024.11 ~ 2025.09<br>
-[(주)발켄모빌리티](https://www.balkenm.com/) | Backend Developer | 2025.08.01 ~ 2026.03.31
+[(주)발켄모빌리티](https://www.balkenm.com/) | Backend Developer | 2025.08.01 ~ 2026.03.31<br>
 [(주)어크로스비](https://www.acrossb.net/) | FullStack Engineer | 2026.12.10 ~
 
 ## 🖊️ history
@@ -20,7 +20,7 @@ GDSC(GDGoC) DGU Server/Cloud General 멤버(수료) (2023.09.15 ~ 2024.08.23)<br
 구름톤 유니브 3기(수료) (2024.07.22 ~ 2025.01.19)<br>
 JUNCTION ASIA 2024 (2024.08.09 ~ 2024.08.11)<br>
 2024 공개소프트웨어 개발자대회 (2024.07.04 ~ 2024.11.13)<br>
-동국대학교 컴퓨터AI학과 컴퓨터공학전공 석사과정 - Computer Security & Distributed Computing Lab (2025.03 ~ )
+동국대학교 컴퓨터AI학과 컴퓨터공학전공 석사과정 - Computer Security & Distributed Computing Lab (2025.03 ~ 2027.02)
 
 ## 🛠️ Tech
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
