@@ -10,6 +10,7 @@
 [INGLO](https://teaminglo.framer.website/) | Backend Developer | [Giggle(andriod)](https://play.google.com/store/apps/details?id=com.teaminglo236.Giggle&hl=ko) / [Giggle(ios)](https://apps.apple.com/kr/app/giggle/id6738636373) 웹 애플리케이션 서버 개발 및 인프라 관리 | 2024.06 ~ 2025.07<br>
 [툭스캔](https://www.tookscan.com/) | Backend Developer | [툭스캔](https://www.tookscan.com) 웹 애플리케이션 서버 개발 및 인프라 관리 | 2024.11 ~ 2025.09<br>
 [(주)발켄모빌리티](https://www.balkenm.com/) | Backend Developer | 2025.08.01 ~ 2026.03.31
+[(주)어크로스비](https://www.acrossb.net/) | FullStack Engineer | 2026.12.10 ~
 
 ## 🖊️ history
 동국대학교 컴퓨터공학과 학부 졸업(2020.03.02 ~ 2025.02.13)<br>
